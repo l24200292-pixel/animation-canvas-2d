@@ -1,0 +1,70 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    overflow-x: hidden;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Contenedor principal con imagen de fondo */
+.main-container {
+    min-height: calc(100vh - 120px);
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.55)),
+        url('../img/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Tarjeta glassmorphism */
+.glass-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    color: white;
+}
+
+/* Canvas con efecto vidrio */
+.glass-canvas {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+}
+
+/* Footer */
+.footer {
+    background: rgba(0, 0, 0, 0.85);
+}
+
+/* Botón principal */
+.btn-primary {
+    background: linear-gradient(45deg, #00d2ff, #3a7bd5);
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Efecto hover botón */
+.btn-primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Inputs en glass */
+.form-control {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+}
+
+.form-control::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+.form-range::-webkit-slider-thumb {
+    background: #00d2ff;
+}
